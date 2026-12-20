@@ -18,12 +18,24 @@
 
 ### Open Source Contributions
 
-| Project | Repo stars | Merged contribution |
-| --- | ---: | --- |
-| [Claude-Mem](https://github.com/thedotmack/claude-mem) | 122.3k ⭐ | [#6966](https://github.com/thedotmack/claude-mem/pull/6966) · Verified that Hermes One Desktop can recall saved observations and documented the memory provider setup.<br>[#6935](https://github.com/thedotmack/claude-mem/pull/6935) · Added an importable Dify workflow to recall observations and save handoff notes. |
-| [FastMCP](https://github.com/PrefectHQ/fastmcp) | 28.4k ⭐ | [#6184](https://github.com/PrefectHQ/fastmcp/pull/6184) · Isolated mutable defaults across transformed tool calls. |
-| [Haystack](https://github.com/deepset-ai/haystack) | 27.0k ⭐ | [#13508](https://github.com/deepset-ai/haystack/pull/13508) · Rejected `NaN` weights in `MetaFieldRanker`. |
-| [Pyjanitor](https://github.com/pyjanitor-devs/pyjanitor) | 1.5k ⭐ | [#1841](https://github.com/pyjanitor-devs/pyjanitor/pull/1841) · Added list and tuple support to `unionize_dataframe_categories`.<br>[#1842](https://github.com/pyjanitor-devs/pyjanitor/pull/1842) · Sped up `normal_cdf` with `scipy.special.ndtr`, preserving dtype promotion and the original index. |
+**12 merged PRs** across 4 featured projects
+
+| Project | Stars | Merged PRs |
+| :--- | ---: | ---: |
+| [Claude-Mem](https://github.com/thedotmack/claude-mem) | 123.5k ⭐ | [**8**](https://github.com/thedotmack/claude-mem/pulls?q=is%3Apr+is%3Amerged+author%3Apriy-anshugupta) |
+| [FastMCP](https://github.com/PrefectHQ/fastmcp) | 29.1k ⭐ | [1](https://github.com/PrefectHQ/fastmcp/pull/6184) |
+| [Haystack](https://github.com/deepset-ai/haystack) | 27.3k ⭐ | [1](https://github.com/deepset-ai/haystack/pull/13508) |
+| [Pyjanitor](https://github.com/pyjanitor-devs/pyjanitor) | 1.5k ⭐ | [2](https://github.com/pyjanitor-devs/pyjanitor/pulls?q=is%3Apr+is%3Amerged+author%3Apriy-anshugupta) |
+
+<details>
+<summary>Selected changes in FastMCP, Haystack and Pyjanitor</summary>
+
+- [FastMCP #6184](https://github.com/PrefectHQ/fastmcp/pull/6184) · Prevented transformed tool calls from sharing mutable defaults.
+- [Haystack #13508](https://github.com/deepset-ai/haystack/pull/13508) · Rejected `NaN` weights in `MetaFieldRanker`.
+- [Pyjanitor #1841](https://github.com/pyjanitor-devs/pyjanitor/pull/1841) · Added list and tuple support to `unionize_dataframe_categories`.
+- [Pyjanitor #1842](https://github.com/pyjanitor-devs/pyjanitor/pull/1842) · Sped up `normal_cdf` while preserving dtype promotion and the original index.
+
+</details>
 
 ### Selected projects
 
