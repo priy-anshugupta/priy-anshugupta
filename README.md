@@ -18,11 +18,11 @@
 
 ### Open Source Contributions
 
-**12 merged PRs** across 4 featured projects
+**14 merged PRs** across 4 featured projects
 
 | Project | Stars | Merged PRs |
 | :--- | ---: | ---: |
-| [Claude-Mem](https://github.com/thedotmack/claude-mem) | 123.5k ⭐ | [**8**](https://github.com/thedotmack/claude-mem/pulls?q=is%3Apr+is%3Amerged+author%3Apriy-anshugupta) |
+| [Claude-Mem](https://github.com/thedotmack/claude-mem) | 123.5k ⭐ | [**10**](https://github.com/thedotmack/claude-mem/pulls?q=is%3Apr+is%3Amerged+author%3Apriy-anshugupta) |
 | [FastMCP](https://github.com/PrefectHQ/fastmcp) | 29.1k ⭐ | [1](https://github.com/PrefectHQ/fastmcp/pull/6184) |
 | [Haystack](https://github.com/deepset-ai/haystack) | 27.3k ⭐ | [1](https://github.com/deepset-ai/haystack/pull/13508) |
 | [Pyjanitor](https://github.com/pyjanitor-devs/pyjanitor) | 1.5k ⭐ | [2](https://github.com/pyjanitor-devs/pyjanitor/pulls?q=is%3Apr+is%3Amerged+author%3Apriy-anshugupta) |
