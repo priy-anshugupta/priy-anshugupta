@@ -18,18 +18,22 @@
 
 ### Open Source Contributions
 
-**14 merged PRs** across 4 featured projects
+**25 merged PRs** across 5 featured projects
 
 | Project | Stars | Merged PRs |
 | :--- | ---: | ---: |
-| [Claude-Mem](https://github.com/thedotmack/claude-mem) | 123.5k ⭐ | [**10**](https://github.com/thedotmack/claude-mem/pulls?q=is%3Apr+is%3Amerged+author%3Apriy-anshugupta) |
+| [Claude-Mem](https://github.com/thedotmack/claude-mem) | 124.0k ⭐ | [**20**](https://github.com/thedotmack/claude-mem/pulls?q=is%3Apr+is%3Amerged+author%3Apriy-anshugupta) |
+| [RAGFlow](https://github.com/infiniflow/ragflow) | 95.8k ⭐ | [1](https://github.com/infiniflow/ragflow/pull/24138) |
 | [FastMCP](https://github.com/PrefectHQ/fastmcp) | 29.1k ⭐ | [1](https://github.com/PrefectHQ/fastmcp/pull/6184) |
 | [Haystack](https://github.com/deepset-ai/haystack) | 27.3k ⭐ | [1](https://github.com/deepset-ai/haystack/pull/13508) |
 | [Pyjanitor](https://github.com/pyjanitor-devs/pyjanitor) | 1.5k ⭐ | [2](https://github.com/pyjanitor-devs/pyjanitor/pulls?q=is%3Apr+is%3Amerged+author%3Apriy-anshugupta) |
 
 <details>
-<summary>Selected changes in FastMCP, Haystack and Pyjanitor</summary>
+<summary>Selected changes across all five projects</summary>
 
+- [Claude-Mem #7793](https://github.com/thedotmack/claude-mem/pull/7793) · Fixed file context after PowerShell changed directories with `Set-Location`.
+- [Claude-Mem #7792](https://github.com/thedotmack/claude-mem/pull/7792) · Fixed incorrect subagent status when timestamps mixed seconds and milliseconds.
+- [RAGFlow #24138](https://github.com/infiniflow/ragflow/pull/24138) · Switched Confluence Cloud space validation to the v2 API.
 - [FastMCP #6184](https://github.com/PrefectHQ/fastmcp/pull/6184) · Prevented transformed tool calls from sharing mutable defaults.
 - [Haystack #13508](https://github.com/deepset-ai/haystack/pull/13508) · Rejected `NaN` weights in `MetaFieldRanker`.
 - [Pyjanitor #1841](https://github.com/pyjanitor-devs/pyjanitor/pull/1841) · Added list and tuple support to `unionize_dataframe_categories`.
